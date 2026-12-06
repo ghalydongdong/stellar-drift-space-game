@@ -1,8 +1,8 @@
 # Stellar Drift — Surveyor of the Veil
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![make.fun bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200/badge.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![AI agent](https://make.fun/agent.svg)](https://make.fun)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/ghalydongdong/stellar-drift-space-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/ghalydongdong/stellar-drift-space-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A complete, original 2D space exploration game that plays offline in a desktop browser from its own files. Pilot the survey ship **AURORA** through a charted sector: scan all 5 planets, collect ore and data, dodge drifting asteroids, and dock at the relay station to refuel and repair. Surveying a whole sector opens the next, denser one.
 
